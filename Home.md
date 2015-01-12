@@ -10,5 +10,5 @@ jazztel, ono, sideshare...
 
 ###que es un servidor y un cliente?
 un servidor es una computadora donde se almacenan todas las wed registradas y son utilicidas a traves de internet
-
+por el cliente
 
