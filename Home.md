@@ -6,7 +6,7 @@ y la ip publica es de caracter abierto tocando servidores y paginas wed etc.
 ###QUE ES FQDN?
 es el nombre que se le pone ala computadora y ala vez al dominio
 ###enumerar servicios de servidores (ej wed)
-
+jazztel, ono, sideshare
 
 ###que es un servidor y un cliente?
 
