@@ -4,8 +4,8 @@ y la ip publica es de caracter abierto tocando servidores y paginas wed etc.
 
 
 ###QUE ES FQDN?
-
-###enumerar servicios 
+es el nombre que se le pone ala computadora y ala vez al dominio
+###enumerar servicios de servidores (ej wed)
 
 
 ###que es un servidor y un cliente?
