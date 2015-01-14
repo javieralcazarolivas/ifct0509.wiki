@@ -41,6 +41,4 @@ Python
 PHP
 Objetive C
 AJAX
-ASP.net
-
-RubRequisitos minimos de un ordenador para instalar ubuntu server versiones 9,10,12,14
+ASP.ne
