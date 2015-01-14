@@ -1,8 +1,9 @@
-¿que es apache, mysqi, php?
+#¿que es apache, mysqi, php?
+
 Apache es un servidor web HTTP. Nos permite visualizar páginas a través de nuestro navegador, ya estén alojadas en un servidor remoto, en nuestro servidor o en nuestro ordenador. Es el servidor web más popular y entre sus ventajas destaca por su modularidad, ser multiplataforma y la gran comunidad que tiene detrás con una buena documentación y soporte para resolver dudas y problemas. Sin duda una herramienta contrastada y fiable.
 
 
-¿que es lamp, wamp mamp?
+#¿que es lamp, wamp mamp?
 
 LAMP es el acrónimo usado para describir un sistema de infraestructura de internet que usa las siguientes herramientas:
 
@@ -25,7 +26,8 @@ El acrónimo MAMP se refiere al conjunto de programas software comúnmente usado
 - MySQL: Sistema Gestor de Bases de Datos.
 
 - PHP, Perl ó Python, lenguajes de programación usados para la creación de sitios web.
-ENUMERAR LENGUAJES DE PROGRAMACION PARA DESARROLLO DE WEDS
+
+#¿ENUMERAR LENGUAJES DE PROGRAMACION PARA DESARROLLO DE WEDS?
 No obstante, esta entrada quedaría muy triste solo con una recomendación, así que ahí va la lista completa, ordenada por importancia:
 
 SQL
