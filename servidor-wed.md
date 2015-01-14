@@ -25,10 +25,7 @@ El acrónimo MAMP se refiere al conjunto de programas software comúnmente usado
 - MySQL: Sistema Gestor de Bases de Datos.
 
 - PHP, Perl ó Python, lenguajes de programación usados para la creación de sitios web.
-
-
-
-enumerar lenguajes de programacion para desarrollo de weds
+ENUMERAR LENGUAJES DE PROGRAMACION PARA DESARROLLO DE WEDS
 No obstante, esta entrada quedaría muy triste solo con una recomendación, así que ahí va la lista completa, ordenada por importancia:
 
 SQL
@@ -45,4 +42,5 @@ PHP
 Objetive C
 AJAX
 ASP.net
+
 RubRequisitos minimos de un ordenador para instalar ubuntu server versiones 9,10,12,14
