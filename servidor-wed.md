@@ -29,4 +29,20 @@ El acrónimo MAMP se refiere al conjunto de programas software comúnmente usado
 
 
 enumerar lenguajes de programacion para desarrollo de weds
-Requisitos minimos de un ordenador para instalar ubuntu server versiones 9,10,12,14
+No obstante, esta entrada quedaría muy triste solo con una recomendación, así que ahí va la lista completa, ordenada por importancia:
+
+SQL
+Java
+HTML
+JavaScript
+C++
+XML
+C#
+C
+Perl
+Python
+PHP
+Objetive C
+AJAX
+ASP.net
+RubRequisitos minimos de un ordenador para instalar ubuntu server versiones 9,10,12,14
