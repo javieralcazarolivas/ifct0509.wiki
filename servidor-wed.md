@@ -1,5 +1,5 @@
 ¿que es apache, mysqi, php?
-
+Apache es un servidor web HTTP. Nos permite visualizar páginas a través de nuestro navegador, ya estén alojadas en un servidor remoto, en nuestro servidor o en nuestro ordenador. Es el servidor web más popular y entre sus ventajas destaca por su modularidad, ser multiplataforma y la gran comunidad que tiene detrás con una buena documentación y soporte para resolver dudas y problemas. Sin duda una herramienta contrastada y fiable.
 
 
 ¿que es lamp, wamp mamp?
