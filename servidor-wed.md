@@ -16,9 +16,9 @@ Windows, como sistema operativo;
 Apache, como servidor web;
 MySQL, como gestor de bases de datos;
 PHP (generalmente), Perl, o Python, como lenguajes de programación.
-Enumerar lenguajes de programacion para desarrollar webs?
 
 
 
 
+enumerar lenguajes de programacion para desarrollo de weds
 Requisitos minimos de un ordenador para instalar ubuntu server versiones 9,10,12,14
