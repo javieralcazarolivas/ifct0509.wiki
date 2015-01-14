@@ -16,7 +16,15 @@ Windows, como sistema operativo;
 Apache, como servidor web;
 MySQL, como gestor de bases de datos;
 PHP (generalmente), Perl, o Python, como lenguajes de programación.
+El acrónimo MAMP se refiere al conjunto de programas software comúnmente usados para desarrollar sitios web dinámicos sobre sistemas operativos Apple Macintosh, MAC OS X.
 
+- Mac OS X: Sistema operativo.
+
+- Apache: Servidor Web.
+
+- MySQL: Sistema Gestor de Bases de Datos.
+
+- PHP, Perl ó Python, lenguajes de programación usados para la creación de sitios web.
 
 
 
