@@ -1,1 +1,1 @@
-instalar ubuntu wed server
+![foto](http://grabilla.com/05110-73bbbb6f-3a57-4661-9b10-fa9090314526.png)
