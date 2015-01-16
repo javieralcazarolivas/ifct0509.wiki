@@ -90,3 +90,12 @@ Lenguaje Ruby
 -DISCO DURO DE 15GB (swap incluida)
 
 -TARGETA GRAFICA Y MONITOR CAPAZ DE SOPORTAR UNA RESOLUCION DE 800x600
+
+
+#UBUNTU SERVER 9.09
+
+
+Memoria RAM: 256 MB, para poder ejecutarlo en modo live CD 384MB..
+Espacio Disco Duro: Se necesitan al menos 4GB.
+Procesador: Intel TM o compatible a 300 MHz
+Tarjeta gráfica: SVGA, para efectos 3D se necesita aceleradora gráfica 3D compatible con OpenGL.
