@@ -67,4 +67,9 @@ Lenguaje Ruby
 
 4.- Requisitos mínimos de un ordenador para instalar Ubuntu Server versiones 9.10.12.14.
 UBUNTU SERVER 14.04:
--Procesador 1000Hz o 1 GHZ-RAM: 512MB a MAS -Espacio en el disco duro 10Gb (swapincluida) -Targeta grafica y monitor capaz de soportar una resolucion 1024
+
+-Procesador 1000Hz o 1 GHZ-RAM: 512MB a MAS
+
+ -Espacio en el disco duro 10Gb (swapincluida)
+
+ -Targeta grafica y monitor capaz de soportar una resolucion 1024
