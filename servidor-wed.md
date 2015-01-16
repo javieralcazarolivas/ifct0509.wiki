@@ -73,3 +73,15 @@ UBUNTU SERVER 14.04:
  -Espacio en el disco duro 10Gb (swapincluida)
 
  -Targeta grafica y monitor capaz de soportar una resolucion 1024
+
+-LECTOR DVD PUERTO USB.
+
+-TARGETAS GRAPHICAS 915 O SUPERIOR,NVIDIA,ATI MODELO REDEON HD 2000
+
+#UBUNTU SERVER 12.04
+
+-REQUISITOS MINIMOS:
+
+-PROCESADOR x86 a1 GHZ.
+
+-
