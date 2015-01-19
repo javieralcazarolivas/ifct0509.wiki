@@ -8,7 +8,7 @@
 ![google] (http://grabilla.com/05113-d22b7b82-b28f-4ef0-804a-717eaa2204db.png)
 
 4ºMarcar tipo de archivo.
-![google] (http://grabilla.com/05113-9200e446-cf4c-46f0-b58d-4db87440c006.html)
+![google] (http://grabilla.com/05113-9200e446-cf4c-46f0-b58d-4db87440c006.png)
 
 5ºAlmacenamiento de unidad de disco duro fisico.
 ![google] (http://grabilla.com/05113-9200e446-cf4c-46f0-b58d-4db87440c006.png)
