@@ -11,7 +11,8 @@
 ![google] (http://grabilla.com/05113-9200e446-cf4c-46f0-b58d-4db87440c006.png)
 
 5ºAlmacenamiento de unidad de disco duro fisico.
-![google] (http://grabilla.com/05113-9200e446-cf4c-46f0-b58d-4db87440c006.png)
+![google] ()
+http://grabilla.com/05113-20dcd048-df20-4790-be6f-2a63cb1070e8.png)
 
 6ºUbicacion del archivo.
 
